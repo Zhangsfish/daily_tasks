@@ -1,57 +1,57 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T22:15:17.470969+00:00",
+  "generated_at": "2026-12-04T11:38:14.459036+00:00",
   "sections": {
     "global": [
       {
-        "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+        "title": "Five killed in fire at Russian nuclear research centre",
         "source": "The Guardian",
-        "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-        "published_at": "2026-12-03T21:54:11+00:00",
-        "checked_at": "2026-12-03T22:15:17.470969+00:00",
+        "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+        "published_at": "2026-12-04T09:50:17+00:00",
+        "checked_at": "2026-12-04T11:38:14.459036+00:00",
         "corroboration": {
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T21:35:35+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T09:21:24+00:00"
         },
         "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
       },
       {
-        "title": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+        "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss",
-        "published_at": "2026-12-03T21:09:36+00:00",
-        "checked_at": "2026-12-03T22:15:17.470969+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+        "published_at": "2026-12-04T08:20:17+00:00",
+        "checked_at": "2026-12-04T11:38:14.459036+00:00",
         "corroboration": {
           "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-          "published_at": "2026-12-03T17:27:47+00:00"
+          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+          "published_at": "2026-12-04T05:24:48+00:00"
         },
         "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
       },
       {
-        "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-        "published_at": "2026-12-03T20:45:35+00:00",
-        "checked_at": "2026-12-03T22:15:17.470969+00:00",
+        "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+        "published_at": "2026-12-04T07:12:34+00:00",
+        "checked_at": "2026-12-04T11:38:14.459036+00:00",
         "corroboration": {
           "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-03T17:17:29+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-03T15:17:53+00:00"
         },
         "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
       },
       {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T20:08:37+00:00",
-        "checked_at": "2026-12-03T22:15:17.470969+00:00",
+        "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+        "published_at": "2026-12-04T05:24:32+00:00",
+        "checked_at": "2026-12-04T11:38:14.459036+00:00",
         "corroboration": {
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-          "published_at": "2026-12-03T19:15:52+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-04T01:41:18+00:00"
         },
         "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
       }
@@ -62,24 +62,11 @@
         "source": "Ars Technica",
         "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
         "published_at": "2026-12-03T21:38:30+00:00",
-        "checked_at": "2026-12-03T22:15:17.470969+00:00",
+        "checked_at": "2026-12-04T11:38:14.459036+00:00",
         "corroboration": {
           "source": "The Verge",
           "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
           "published_at": "2026-12-03T16:24:27+00:00"
-        },
-        "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
-      },
-      {
-        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-        "published_at": "2026-12-02T16:00:00+00:00",
-        "checked_at": "2026-12-03T22:15:17.470969+00:00",
-        "corroboration": {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-          "published_at": "2026-12-02T15:55:09+00:00"
         },
         "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
       }
