@@ -1,72 +1,59 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T04:39:26.666722+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:52:06.775821+00:00",
   "sections": {
     "global": [
       {
-        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T03:48:08+00:00",
-        "checked_at": "2026-12-05T04:39:26.666722+00:00",
+        "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+        "source": "DW",
+        "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
+        "published_at": "2026-12-09T04:21:00+00:00",
+        "checked_at": "2026-12-09T07:52:06.775821+00:00",
         "corroboration": {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "published_at": "2026-12-04T21:35:44+00:00"
-        },
-        "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
-      },
-      {
-        "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-        "published_at": "2026-12-05T02:14:48+00:00",
-        "checked_at": "2026-12-05T04:39:26.666722+00:00",
-        "corroboration": {
-          "source": "DW",
-          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-05T00:33:00+00:00"
-        },
-        "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
-      },
-      {
-        "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
-        "source": "The Guardian",
-        "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
-        "published_at": "2026-12-05T02:04:44+00:00",
-        "checked_at": "2026-12-05T04:39:26.666722+00:00",
-        "corroboration": {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-04T21:55:57+00:00"
-        },
-        "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
-      },
-      {
-        "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T20:54:46+00:00",
-        "checked_at": "2026-12-05T04:39:26.666722+00:00",
-        "corroboration": {
-          "source": "DW",
-          "url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-04T17:38:00+00:00"
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "published_at": "2026-12-09T03:08:29+00:00"
         },
         "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
       }
     ],
     "ai": [
       {
-        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-        "published_at": "2026-12-03T21:38:30+00:00",
-        "checked_at": "2026-12-05T04:39:26.666722+00:00",
+        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "published_at": "2026-12-08T21:31:00+00:00",
+        "checked_at": "2026-12-09T07:52:06.775821+00:00",
         "corroboration": {
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-          "published_at": "2026-12-03T16:24:27+00:00"
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "published_at": "2026-12-08T19:45:07+00:00"
+        },
+        "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
+      },
+      {
+        "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+        "published_at": "2026-12-08T19:22:29+00:00",
+        "checked_at": "2026-12-09T07:52:06.775821+00:00",
+        "corroboration": {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "published_at": "2026-12-08T15:01:22+00:00"
+        },
+        "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
+      },
+      {
+        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "published_at": "2026-12-08T17:14:00+00:00",
+        "checked_at": "2026-12-09T07:52:06.775821+00:00",
+        "corroboration": {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "published_at": "2026-12-08T17:00:00+00:00"
         },
         "uncertainty": "两家独立来源的标题与时间相互印证；自动核查未逐项验证正文细节，事件仍可能变化。"
       }
